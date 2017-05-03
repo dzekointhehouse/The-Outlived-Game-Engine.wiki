@@ -8,3 +8,10 @@ The enemy of the game are viscous nightmare invoking… blobs. Not sure what the
 * 2 vs 2 Survival Mode
 
 ![affisch](https://scontent-arn2-1.xx.fbcdn.net/v/t31.0-8/17835105_10208408068068777_8807549937719491165_o.jpg?oh=77db2a82d8d08bc5b0486c005ce01543&oe=59569A7C)
+
+## Engine
+
+Design Patterns in use:
+* Observer pattern
+* Flyweight pattern
+* Singleton
