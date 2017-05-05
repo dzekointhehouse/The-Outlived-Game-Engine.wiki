@@ -15,3 +15,4 @@ Design Patterns in use:
 * Observer pattern
 * Flyweight pattern
 * Singleton
+* Builder pattern
